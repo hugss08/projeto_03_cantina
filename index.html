@@ -44,5 +44,115 @@
             </div>
         </nav>
     </header>
-    
+
+    <main class="container py-4">
+        <section class="mb-4" aria-labelledby="titulo-principal">
+            <div class="d-flex flex-wrap justify-content-between aling-items-center gap-2">
+                <div>
+                    <h1 id="titulo-principal" class="h3 mb-1">Catálogo da Cantina</h1>
+                    <p class="text-body-secondary mb-0">
+                        Gerencie os itens do cardápio, preços, descontos e sabores ou recheios.
+                    </p>
+                </div>
+                <button
+                type="button"
+                id="btn-alternar-formulario"
+                class="btn btn-outline-primary"
+                aria-expanded="true"
+                aria-controls="area-formulario-produto">Ocultar formulário
+                </button>
+            </div>
+        </section>
+
+        <div id="alerta-feedback" class="alert d-none" role="alert"></div>
+
+        <section id="sec-cadastro" class="mb-5" aria-labelledby="titulo-formulario">
+            <div id="area-formulario-produto" class="card shadow-sm">
+                <div class="card-body">
+                    <div class="d-flex flex-wrap justify-content-between aling-items-center gap-2 mb-3">
+                        <h2 id="titulo-formulario" class="h5 mb-0">Cadastrar novo item</h2>
+                        <span id="indicador-modo-edicao" class="badge text-bg-warning d-none">
+                            Modo de edição
+                        </span>
+                    </div>
+
+                    <form id="form-produto" novalidate>
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="campo-nome" class="form-label">Nome do produto</label>
+                                <input
+                                type="text"
+                                class="form-control"
+                                id="campo-nome"
+                                name="nome"
+                                placeholder="Ex.: Empada de frango">
+                                <div id="erro-nome" class="invalid-feedback d-block" aria-live="polite"></div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="campo-categoria" class="form-label">Categoria</label>
+                                <select class="form-select" id="campo-categoria" name="categoria">
+                                    <option value="">Selecione uma categoria</option>
+                                    <option value="Bebidas">Bebidas</option>
+                                    <option value="Lanches">Lanches</option>
+                                    <option value="Sobremesas">Sobremesas</option>
+                                </select>
+                                <div id="erro-categoria" class="invalid-feedback d-block" aria-live="polite"></div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="campo-sabor" class="form-label">Sabor ou Recheio</label>
+                                <input
+                                type="text"
+                                class="form-control"
+                                id="campo-sabor"
+                                name="sabor"
+                                placeholder="Ex.: Frango cremoso">
+                                <div id="erro-sabor" class="invalid-feedback d-block" aria-live="polite">
+                                </div>
+                                <div class="col-12 col-sm-6 col-md-3">
+                                    <label for="campo-preco" class="form-label">Preço (R$)</label>
+                                    <input
+                                    type="number"
+                                    step="0.01"
+                                    class="form-control"
+                                    id="campo-preco"
+                                    name="preco"
+                                    placeholder="0.00">
+                                    <div id="erro-preco" class="invalid-feedback d-block" aria-live="polite"></div>
+                                </div>
+                                <div class="col-12 col-sm-6 col-md-3">
+                                    <label for="campo-desconto" class="form-label">Desconto (%)</label>
+                                    <input
+                                    type="number"
+                                    step="0.01"
+                                    class="form-control"
+                                    id="campo-desconto"
+                                    name="desconto"
+                                    placeholder="0 a 100">
+                                    <div id="erro-desconto" class="invalid-feedback d-block" aria-live="polite"></div>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2 mt-4">
+                                <button type="submit" id="btn-submit-produto" class="btn btn-primary">
+                                    Cadastrar produto
+                                </button>
+                                <button
+                                type="button"
+                                id="btn-cancelar-edicao"
+                                class="btn btn-secondary d-none">Cancelar edição</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        
+    </main
+
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="js/calculo.js"></script>
+  <script src="js/app.js"></script>
 </body>
