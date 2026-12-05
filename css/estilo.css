@@ -1,0 +1,137 @@
+/* =====================================================
+   Cantina Sabores do Campus — estilo próprio
+   (carregado DEPOIS do Bootstrap, para poder mudar o visual dele)
+
+   Paleta de cores:
+   laranja (principal) ..... #C2410C
+   laranja escuro .......... #9A3412  (mouse em cima)
+   laranja mais escuro ..... #7C2D12  (botão sendo clicado)
+   marrom (títulos) ........ #5C3D2E
+   texto ................... #3B2A20
+   creme (fundo) ........... #FFF8F0
+   bege (bordas) ........... #F1D9C6
+   ===================================================== */
+
+
+/* ---------- 1. Página ---------- */
+
+body {
+  background-color: #FFF8F0;
+  color: #3B2A20;
+}
+
+h1,
+h2,
+h3 {
+  color: #5C3D2E;
+}
+
+
+/* ---------- 2. Navbar ---------- */
+
+/* A classe bg-dark do Bootstrap usa !important,
+   por isso aqui também é preciso usar !important para trocar a cor. */
+.navbar.bg-dark {
+  background-color: #C2410C !important;
+}
+
+.navbar .navbar-brand {
+  color: #FFFFFF;
+}
+
+/* Links brancos: no laranja, o branco tem bom contraste */
+.navbar .nav-link {
+  color: #FFFFFF;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #FFE8D6;
+  text-decoration: underline;
+}
+
+
+/* ---------- 3. Botões ---------- */
+
+/* No Bootstrap 5.3, as cores dos botões ficam em variáveis (--bs-btn-...).
+   Trocando as variáveis, o botão muda em todos os estados:
+   normal, mouse em cima (hover), clicado (active) e com foco. */
+
+.btn-primary {
+  --bs-btn-bg: #C2410C;
+  --bs-btn-border-color: #C2410C;
+  --bs-btn-hover-bg: #9A3412;
+  --bs-btn-hover-border-color: #9A3412;
+  --bs-btn-active-bg: #7C2D12;
+  --bs-btn-active-border-color: #7C2D12;
+  --bs-btn-focus-shadow-rgb: 194, 65, 12;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #C2410C;
+  --bs-btn-border-color: #C2410C;
+  --bs-btn-hover-color: #FFFFFF;
+  --bs-btn-hover-bg: #C2410C;
+  --bs-btn-hover-border-color: #C2410C;
+  --bs-btn-active-color: #FFFFFF;
+  --bs-btn-active-bg: #9A3412;
+  --bs-btn-active-border-color: #9A3412;
+  --bs-btn-focus-shadow-rgb: 194, 65, 12;
+}
+
+
+/* ---------- 4. Formulário ---------- */
+
+/* Borda e brilho laranja no campo que está sendo usado */
+.form-control:focus,
+.form-select:focus {
+  border-color: #C2410C;
+  box-shadow: 0 0 0 0.25rem rgba(194, 65, 12, 0.25);
+}
+
+
+/* ---------- 5. Cards ---------- */
+
+.card {
+  border-color: #F1D9C6;
+}
+
+/* Cards dos produtos (criados pelo JavaScript dentro de #lista-cards-produtos) */
+#lista-cards-produtos .card {
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#lista-cards-produtos .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(92, 61, 46, 0.15);
+}
+
+/* Use esta classe no preço final, quando montar o card no JavaScript */
+.preco-final {
+  color: #C2410C;
+  font-weight: 700;
+}
+
+
+/* ---------- 6. Foco visível (acessibilidade, R39) ---------- */
+
+/* Contorno bem visível quando o usuário navega pelo teclado (Tab) */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #5C3D2E;
+  outline-offset: 2px;
+}
+
+/* Dentro da navbar laranja, o contorno branco aparece melhor */
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+  outline-color: #FFFFFF;
+}
+
+
+/* ---------- 7. Rodapé / Sobre (para quando ele for criado) ---------- */
+
+footer {
+  background-color: #5C3D2E;
+  color: #FFF8F0;
+}
