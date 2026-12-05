@@ -145,9 +145,62 @@
                 </div>
             </div>
         </section>
+        <section id="sec-catalogo" aria-labelledby="titulo-catalogo">
+            <div class="row g-3 mb-4">
+                <div class="col-12 col-md-4">
+                    <div class="card border-0 bg-light h-100">
+                        <div class="card-body py-3">
+                            <p id="contador-total" class="mb-0 fw-semibold">Total cadastrado: 4</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card border-0 bg-light h-100">
+                        <div class="card-body py-3">
+                            <p id="contador-exibidos" class="mb-0 fw-semibold">Quantidade exibida: 4</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card border-0 bg-light h-100">
+                        <div class="card-body py-3">
+                            <p id="contador-bebidas" class="mb-0 fw-semibold">Bebidas no cardápio: 2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <h2 id="titulo-catalogo" class="h5 mb-3">Consultar cardápio</h2>
+                    <div class="row g-3">
+                        <div class="col-12 col-md-7">
+                            <label for="campo-busca" class="form-label">Buscar por nome</label>
+                            <input
+                            type="search"
+                            class="form-control"
+                            id="campo-busca"
+                            placeholder="Digite o nome do item...">
+                        </div>
+                        <div class="col-12 col-md-5">
+                            <label for="filtro-categoria" class="form-label">Filtrar por categoria</label>
+                            <select class="form-select" id="filtro-categoria">
+                                <option value="">Todas as categorias</option>
+                                <option value="Bebidas">Bebidas</option>
+                                <option value="Lanches">Lanches</option>
+                                <option value="Sobremesas">Sobremesas</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="mensagem-vazia" class="alert alert-info d-none" role="status">
+                Nenhum produto encontrado.
+            </div>
+            <div id="lista-cards-produtos" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
+        </section>
 
         
-    </main
+        </main
 
     <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
