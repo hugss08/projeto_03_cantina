@@ -198,8 +198,54 @@
             </div>
             <div id="lista-cards-produtos" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
         </section>
-
     </main>
+
+    <footer class="py-3 mt-5 border-top">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+        <span>Cantina Sabores do Campus — Catálogo Dinâmico</span>
+        <span>Integrantes: Hugo e Victor</span>
+      </div>
+    </footer>
+
+    <div
+      class="modal fade"
+      id="modal-confirmar-exclusao"
+      tabindex="-1"
+      aria-labelledby="titulo-modal-exclusao"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="titulo-modal-exclusao">Confirmar exclusão</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Fechar janela"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p class="mb-0">
+              Deseja realmente excluir o produto <strong id="nome-produto-exclusao"></strong>?
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              id="btn-cancelar-exclusao"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cancelar
+            </button>
+            <button type="button" id="btn-confirmar-exclusao" class="btn btn-danger">
+              Excluir
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
