@@ -8,7 +8,7 @@ Projeto 03 da lista de projetos (Equipe 15).
 ## Integrantes
 
 - Hugo Henrique Borges Costa
-- Victor (PREENCHER O NOME COMPLETO)
+- Victor Emanuel de Santana Castro
 
 ## Objetivo do sistema
 
@@ -62,10 +62,24 @@ README.md         esta documentação e o roteiro de testes
 
 ## Participação de cada integrante
 
-> PREENCHER: o que cada um fez. O histórico de commits ajuda a lembrar.
+Conforme o histórico de commits do repositório:
 
-- **Hugo:** ...
-- **Victor:** ...
+**Victor Emanuel de Santana Castro**
+
+- Estrutura inicial do projeto e barra de navegação (navbar) — 04/12
+- Formulário de cadastro de produtos: campos, rótulos e áreas de erro — 04/12
+- Área do cardápio: contadores, busca, filtro por categoria, aviso de nenhum produto e área dos cards — 05/12
+- Rodapé com os integrantes e modal de confirmação da exclusão — 06/12
+- Correção do nome dos integrantes no README — 07/12
+
+**Hugo Henrique Borges Costa**
+
+- Correção da estrutura do HTML e organização das pastas `css/` e `js/` — 05/12
+- Estilo visual da cantina (`css/estilo.css`) — 05/12
+- Funções `calcularPrecoFinal()` e `formatarMoeda()` (`js/calculo.js`) — 05/12
+- Produtos iniciais da ficha e exibição dos produtos em cards — 05/12
+- Cadastro com validação, busca, filtro, edição, exclusão com o modal e contadores (`js/app.js`) — 07/12
+- README com o roteiro de testes — 07/12
 
 ## Limitações conhecidas
 
