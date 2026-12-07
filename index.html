@@ -99,7 +99,7 @@
                                 <div id="erro-categoria" class="invalid-feedback d-block" aria-live="polite"></div>
                             </div>
                             <div class="col-12 col-md-6">
-                                <label for="campo-sabor" class="form-label">Sabor ou Recheio</label>
+                                <label for="campo-sabor" class="form-label">Sabor ou recheio</label>
                                 <input
                                 type="text"
                                 class="form-control"
@@ -196,11 +196,14 @@
             <div id="mensagem-vazia" class="alert alert-info d-none" role="status">
                 Nenhum produto encontrado.
             </div>
+            <div id="mensagem-catalogo-vazio" class="alert alert-warning d-none" role="status">
+                O cardápio está vazio. Cadastre um produto para começar.
+            </div>
             <div id="lista-cards-produtos" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
         </section>
     </main>
 
-    <footer class="py-3 mt-5 border-top">
+    <footer id="sec-sobre" class="py-3 mt-5 border-top">
       <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small">
         <span>Cantina Sabores do Campus — Catálogo Dinâmico</span>
         <span>Integrantes: Hugo e Victor</span>
