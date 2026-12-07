@@ -8,7 +8,7 @@ Projeto 03 da lista de projetos (Equipe 15).
 ## Integrantes
 
 - Hugo Henrique Borges Costa
-- Victor (PREENCHER O NOME COMPLETO)
+- Victor Emanuel de Santana Castro
 
 ## Objetivo do sistema
 
